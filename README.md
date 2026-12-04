@@ -14,7 +14,7 @@ I'm a junior full-stack developer with a CS degree from USI Lugano. I build web 
 
 - 🎓 BSc in Informatics at **USI Lugano** (2020–2025)
 - 💼 Python developer at **3Bee** back in 2018, then freelance websites for Swiss companies, and now for small businesses around Chieti
-- ⚽ I play football in Serie D in the afternoons, so I'm a big fan of async communication
+- ⚽ I play football in Serie D (semi-pro Italian 4th division) in the afternoons, so I'm a big fan of async communication
 - 📫 Best way to reach me: the [contact form on my portfolio](https://feeeerro.github.io/websites/portfolio/#contatti). More of an email person? [ferruccio.robi6@gmail.com](mailto:ferruccio.robi6@gmail.com) works too
 
 ## 🌐 Start here
